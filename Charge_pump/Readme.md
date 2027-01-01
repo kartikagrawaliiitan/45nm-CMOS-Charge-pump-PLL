@@ -99,16 +99,16 @@ The following signals were monitored:
 | 0 | 1 | Discharging operation |
 | 1 | 1 | Simultaneous control activation; implementation-dependent behaviour |
 
-The output voltage is governed by:
+The output voltage variation is governed by:
 
-\[
-I_{CP}=C\frac{dV_C}{dt}
-\]
+$$
+I_{CP} = C \frac{dV_C}{dt}
+$$
 
 Where:
-- \(I_{CP}\) = Net charge pump current.
-- \(C\) = Output capacitance.
-- \(V_C\) = Output voltage.
+- $I_{CP}$ = Net charge pump current.
+- $C$ = Output capacitance.
+- $V_C$ = Output voltage.
 
 ## 7. Performance Characterization
 
@@ -127,17 +127,17 @@ The following parameters will be investigated through further simulations:
 
 ### Current Matching
 
-The current mismatch will be evaluated using:
+The UP and DOWN current mismatch is evaluated using:
 
-\[
-I_{AVG}=\frac{|I_{UP}|+|I_{DOWN}|}{2}
-\]
+$$
+I_{AVG} = \frac{|I_{UP}| + |I_{DOWN}|}{2}
+$$
 
-\[
-Mismatch(\%)=
+$$
+Mismatch(\%) =
 \frac{\left||I_{UP}|-|I_{DOWN}|\right|}
-{I_{AVG}}\times100
-\]
+{I_{AVG}} \times 100
+$$
 
 Numerical results will be added after independent DC characterization.
 
